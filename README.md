@@ -1,5 +1,8 @@
 # صندوق النقد الدولي: مصر والعالم في أرقام — The IMF and Egypt in numbers
 
+**أسئلة يجيبها:** هل تحسّن الحساب الجاري؟ وأين تنكسر السلاسل بين الإصدارات؟
+**Questions it answers:** Did the current account improve, and where do the series break between vintages?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -164,3 +167,17 @@ CODE-GUIDE.md              code guide
 - Opens in a modern Chrome, Edge or Firefox. No installation.
 - All numbers are Latin digits (1234.5) in both languages so they transfer to Excel without corruption.
 - The “Download CSV” button writes a UTF-8 file with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.
